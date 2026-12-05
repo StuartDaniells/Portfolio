@@ -8,7 +8,7 @@ Built with React 18, TypeScript/JavaScript, Vite and Tailwind CSS.
 | Path | Page |
 | --- | --- |
 | `/` | Redirects to `/home` |
-| `/home` / `/home/homePage` | Home (hero, links, résumé download) |
+| `/home` / `/home/homePage` | Home (hero and links) |
 | `/home/about` | About + expertise + capability cards |
 | `/home/resume` | Education, experience, awards, skills |
 | `/home/works` | Works index: organizations, platform map, case-study cards |
@@ -152,7 +152,7 @@ src/
   Pages/Works/         Works index, Mermaid platform map, case-study template
   Pages/               About, Contact, Home, Experience, Recommendations, Works
   Share/               Header, Footer, PageMeta, ScrollToTop, 404, styles
-  assets/images/       images, icons, résumé PDF
+  assets/images/       images and icons
 public/                favicon, manifest, robots.txt, SPA _redirects
 ```
 

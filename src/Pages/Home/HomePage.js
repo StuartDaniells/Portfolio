@@ -1,10 +1,8 @@
 import { Link } from "react-router-dom";
-import resumeFile from "../../assets/images/Stuart Daniells Resume.pdf";
 import {
   FaGithub,
   FaLinkedinIn
 } from "react-icons/fa";
-import { FiDownload } from "react-icons/fi";
 import PageTitle from "../../Share/PageTitle";
 
 const HomePage = () => {
@@ -87,14 +85,6 @@ const HomePage = () => {
           >
             Explore My Work
           </Link>
-          <a
-            href={resumeFile}
-            download="Stuart Daniells Resume.pdf"
-            className="inline-flex w-full items-center justify-center rounded-[35px] border border-[#FA5252] px-7 py-3 text-base font-medium text-[#FA5252] transition-colors duration-200 ease-linear hover:bg-[#FA5252] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FA5252] focus-visible:ring-offset-2 motion-reduce:transition-none sm:w-auto"
-          >
-            <FiDownload aria-hidden="true" className="mr-2 text-lg" />
-            Download Resume
-          </a>
         </div>
         {/* Calls to action end */}
       </div>
